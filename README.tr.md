@@ -38,7 +38,7 @@ sudo acme uninstall                 # veri ve ayarlar kalır
 ## Sürüm hazırlama
 
 ```sh
-cargo install --git https://github.com/nafrucom/onprem-kit
+cargo install onprem-kit
 onprem-kit keygen acme.key          # bir kez; .updates() için açık anahtarı yazar
 onprem-kit pack dist out --app acme --version 1.2.0 --key acme.key --arch x86_64
 ```
